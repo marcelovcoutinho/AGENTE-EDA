@@ -39,7 +39,7 @@ st.markdown("""
         background-color: #f8f9fa;
     }
     .user-message {
-        background-color: #e3f2fd;
+        background-color: #052740;
         border-left-color: #2196f3;
     }
     .agent-message {
